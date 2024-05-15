@@ -1,5 +1,9 @@
 # OASM
 
+## About
+
+Origin Assembly is a simple and powerful language used for rendering and scripting with compiled and super fast execution, able to calculate the 1000th fibonnacii number in 0.6ms on my macbook pro
+
 ## Docs
 [OASM](https://github.com/Mistium/OASM/wiki/OASM)
 
