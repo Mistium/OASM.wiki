@@ -56,6 +56,8 @@ The above code would return "e"
 
 ```join var1 var2 out_var``` - joins var1 and var2 and sets out_var to the result
 
+```jnws var1 var2 out_var``` - joins var1 and var2 with a space inbetween and sets out_var to the result
+
 ## jumps
 
 ```labl name``` - creates a label that can be jumped to
@@ -67,6 +69,8 @@ The above code would return "e"
 ```lthn var1 var2 line/label_name``` if the data in the var at var1 is less than the data in the var at var2, jump to line
 
 ```equl var1 var2 line/label_name``` if the data in the var at var1 is equal to the data in the var at var2, jump to line
+
+```neql var1 var2 line/label_name``` if the data in the var at var1 isnt equal to the data in the var at var2, jump to line
 
 ```ngth var1 var2 line/label_name``` if the data in the var at var1 is not greater than the data in the var at var2, jump to line (equivalent to less than or equal)
 
