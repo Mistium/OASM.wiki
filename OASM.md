@@ -42,13 +42,13 @@ This prints "hi" because it looks inside var1 to find "my_var" and then looks in
 
 ```leng var1 var2``` - finds the length of the data in var1 and sets var2 to the result
 
-```lter var1 var2 out_var``` - finds the letter at the var in var1 of var2 and sets out_var to the result
+```letr var1 var2 out_var``` - finds the letter at the var in var1 of var2 and sets out_var to the result
 
 ```
 setv var 2
 setv string hello!
 setv out
-lter var string out
+letr var string out
 prnt out
 ```
 
